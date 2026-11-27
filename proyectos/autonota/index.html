@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoNota · Lautaro Godoy</title>
+<meta name="description" content="Caso de estudio de AutoNota: el problema, el proceso de análisis, la documentación completa y la demo publicada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="tab" href="../../index.html">Lautaro Godoy</a>
+    <nav aria-label="Secciones">
+      <a href="../../index.html#proyectos" aria-current="page">Proyectos</a>
+      <a href="../../index.html#experiencia">Experiencia</a>
+      <a href="../../index.html#habilidades">Habilidades</a>
+      <a href="../../index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap">
+    <p class="crumb"><a href="../../index.html#proyectos">← Todos los proyectos</a></p>
+    <div class="p-lead">
+      <div>
+        <p class="kicker">Proyecto personal · Noviembre de 2026</p>
+        <h1>AutoNota: el cuaderno de trabajo del autónomo, que hace solo las cuentas</h1>
+        <div class="summary">
+          <div><span>Qué es</span><span>Turnos, clases, pedidos e ingresos en un solo lugar.</span></div>
+          <div><span>Para quién</span><span>Peluqueros, profesores y emprendedores.</span></div>
+          <div><span>Mi rol</span><span>Análisis, especificación, pruebas y publicación.</span></div>
+          <div><span>Duración</span><span>3 semanas, del 4 al 23 de noviembre.</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn main" href="https://autonota-two.vercel.app">Probar la demo</a>
+          <a class="btn" href="#documentacion">Ver la documentación</a>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <div class="mock" role="img" aria-label="Pantalla de AutoNota: agenda del día de una peluquería con turnos y el resumen del mes">
+          <div class="bar"><strong>AutoNota</strong><span>Peluquería Sol</span><span class="chip">Turnero</span></div>
+          <div class="tabs"><span class="on">Agenda</span><span>Movimientos</span><span>Clientes</span><span>Estadísticas</span></div>
+          <div class="page">
+            <h4>Hoy, martes 24</h4>
+            <div class="turno"><span class="h">09:00</span><span>Ana Gómez · Corte y brushing</span><span class="est ok">✓ Realizado</span></div>
+            <div class="turno"><span class="h">10:30</span><span>Martín Ruiz · Corte</span><span class="est au">Ausente</span></div>
+            <div class="turno"><span class="h">12:00</span><span>Sofía Pérez · Color</span><span class="est pr">Programado</span></div>
+            <div class="turno"><span class="h">16:00</span><span>Lucía Díaz · Corte</span><span class="est pr">Programado</span></div>
+            <div class="cuentas">
+              <div><span>Ingresos de noviembre</span><span class="m in">+ $ 184.500</span></div>
+              <div><span>Gastos de noviembre</span><span class="m out">− $ 42.300</span></div>
+              <div class="tot"><span>Te queda</span><span class="m">$ 142.200</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="note">Recreación de la identidad visual de AutoNota con datos de ejemplo.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="En esta página">
+  <a href="#problema">El problema</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#pruebas">Qué cambió con las pruebas</a>
+  <a href="#alcance">Alcance</a>
+  <a href="#documentacion">Documentación</a>
+  <a href="#tecnologia">Tecnología</a>
+  <a href="#probalo">Probalo</a>
+</nav>
+
+<section class="band" id="problema" aria-labelledby="h-prob">
+  <div class="wrap cols">
+    <div>
+      <h2 id="h-prob">El problema</h2>
+      <p style="margin-top:16px;font-size:18px">Los autónomos anotan turnos, alumnos y cobros en cuadernos o chats, y no saben cuánto ganaron en el mes.</p>
+      <p class="soft">AutoNota lo junta en un solo lugar, con la forma de un cuaderno que hace las cuentas solo.</p>
+      
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Tres tipos de negocio, un sistema</h3>
+      <table class="stack">
+        <thead><tr><th>Tipo</th><th>Perfil de ejemplo</th><th>Necesidad principal</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Tipo"><b>Turnero</b></td><td data-l="Perfil">Peluquero, tatuador, masajista</td><td data-l="Necesidad">Organizar turnos, registrar cobros y compras de insumos</td></tr>
+          <tr><td data-l="Tipo"><b>Calendario de clases</b></td><td data-l="Perfil">Profesor particular o de grupo</td><td data-l="Necesidad">Organizar clases, administrar alumnos y registrar pagos</td></tr>
+          <tr><td data-l="Tipo"><b>Ventas</b></td><td data-l="Perfil">Local, venta online, emprendimiento gastronómico</td><td data-l="Necesidad">Anotar pedidos y tareas, registrar ventas y gastos</td></tr>
+        </tbody>
+      </table>
+      
+    </div>
+  </div>
+</section>
+
+<section class="band panel route" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 id="h-proc">Cómo lo encaré</h2>
+    <p class="sub">Primero la especificación completa; después construir, probar y ajustar.</p>
+    <ol class="stations" style="--n:6">
+      <li><b>Relevamiento</b><span>Tres perfiles de autónomo y cómo trabajan hoy.</span><em>4 de noviembre</em></li>
+      <li><b>Requerimientos</b><span>Visión, alcance del MVP y requerimientos RF y RNF.</span><em>PRD</em></li>
+      <li><b>Diseño</b><span>Arquitectura, modelo de datos, API, casos de uso y estándares.</span><em>Documentos 02 a 06</em></li>
+      <li><b>Desarrollo</b><span>Construido en 8 fases a partir de la especificación, con asistencia de IA.</span><em>Repositorio en GitHub</em></li>
+      <li><b>Pruebas con usuario</b><span>Dos rondas de pruebas; lo observado volvió a los requerimientos.</span><em>Test 1 y Test 2</em></li>
+      <li><b>Publicado</b><span>Demo abierta, con monitoreo de errores.</span><em>23 de noviembre</em></li>
+    </ol>
+    <div class="ai">
+      <p><b>Desarrollo asistido por IA.</b> Mi fuerte es lo que pasa antes del código. El código lo generé con IA a partir de esta especificación y lo validé con pruebas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pruebas" aria-labelledby="h-test">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-test">Qué cambió con las pruebas de usuario</h2>
+      <p>Cada fricción encontrada se convirtió en un requerimiento actualizado.</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>Todas las clases se veían iguales, estuvieran pagas o no.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>El color dice el pago: negro nadie, amarillo algunos, verde todos.</div>
+      <p class="ref">RF-33 · Test 1</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>El pago de un alumno se asignaba a un mes.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>El pago se asigna a las clases puntuales que cubre.</div>
+      <p class="ref">RF-34, RF-35 · Test 1 y Test 2</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>Las tareas se marcaban con una casilla.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>Se arrastran entre Pendiente, En curso y Realizada.</div>
+      <p class="ref">RF-53 · Test 1</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>Un turno cancelado quedaba ensuciando la agenda.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>Se borra, solo si no tiene cobros registrados.</div>
+      <p class="ref">RF-14 · Test 1</p>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="alcance" aria-labelledby="h-alc">
+  <div class="wrap">
+    <h2 id="h-alc">Alcance</h2>
+    <div class="grid4" style="margin-top:4px">
+      <div class="item"><h3>Primera versión</h3><p>Web responsive, gratis, en pesos, hasta 3 emprendimientos por usuario.</p></div>
+      <div class="item"><h3>Datos personales</h3><p>Privacidad y términos según la Ley 25.326.</p></div>
+      <div class="item"><h3>Fuera de alcance</h3><p>Recordatorios automáticos, reservas online, stock y app nativa.</p></div>
+      <div class="item"><h3>Próximos pasos</h3><p>Avisos por WhatsApp, Mi cuenta y un tipo de negocio Servicios.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="documentacion" aria-labelledby="h-doc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-doc">Documentación</h2>
+      <p>Seis documentos aprobados y versionados, que se referencian entre sí.</p>
+    </div>
+    <div class="shelf">
+      <a class="doc" style="--c:var(--red)" href="https://docs.google.com/document/d/1bJqLLLEJmRPYam7JCYm8Ls3tpDark3toTAi_UXSgOc0/view">
+        <span class="num">01</span><b>PRD: visión y requerimientos</b><span>Problema, usuarios, alcance y requerimientos.</span><span class="ver"><span>Versión 1.10</span><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1O-lZ-H-Ln_dwi9M5-Gax5bW0UJrpBQQXLV6ewyGGIfY/view">
+        <span class="num">02</span><b>ADR: arquitectura y stack</b><span>Decisiones técnicas con sus alternativas.</span><span class="ver"><span>Versión 1.7</span><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1FmcS-SGoo1d5_IZwCjMREMgkXNNdav3derPIjbF3eOQ/view">
+        <span class="num">03</span><b>ERD y DDL: modelo de datos</b><span>Entidades, relaciones y script SQL.</span><span class="ver"><span>Versión 1.7</span><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/10h4sUbWlWS-c2kJIdPllRFIS7VWJOSbOoUxxiPxcc3U/view">
+        <span class="num">04</span><b>API: especificación y contratos</b><span>Rutas, contratos y errores de la API.</span><span class="ver"><span>Versión 1.9</span><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1sUSZ3rQwRrLRZUC_e2-Lav21P3Vh930Tjw_BRo_UjVI/view">
+        <span class="num">05</span><b>Casos de uso y diagramas de secuencia</b><span>Flujos críticos y diagramas de secuencia.</span><span class="ver"><span>Versión 1.7</span><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1DG05SEhUfkvKUFAeq5eiIF-2V1Gq1fa0berFN2jvesw/view">
+        <span class="num">06</span><b>Estándares y Definition of Done</b><span>Cómo se prueba y cuándo algo está terminado.</span><span class="ver"><span>Versión 1.8</span><i>Abrir →</i></span>
+      </a>
+    </div>
+    <div class="folder">
+      <p>Todos juntos en Google Drive, solo lectura.</p>
+      <a class="btn" href="https://drive.google.com/drive/folders/1Zp6HKE3YxsMgR8KVgDQWJHNrIM9RlQHj">Abrir la carpeta</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tecnologia" aria-labelledby="h-tec">
+  <div class="wrap cols">
+    <div>
+      <h2 id="h-tec">Tecnología</h2>
+      <p class="soft" style="margin-top:12px">Elegida y justificada en el documento 02.</p>
+      <div class="tags" style="margin-top:16px">
+        <span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Zod</span><span>Swagger</span><span>Jest · Vitest</span><span>Playwright</span><span>Docker</span><span>Sentry</span>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Dónde corre</h3>
+      <table class="stack">
+        <thead><tr><th>Pieza</th><th>Servicio</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Pieza">Aplicación web</td><td data-l="Servicio">Vercel</td></tr>
+          <tr><td data-l="Pieza">API REST</td><td data-l="Servicio">Render, en un contenedor Docker</td></tr>
+          <tr><td data-l="Pieza">Base de datos</td><td data-l="Servicio">Neon, PostgreSQL 16</td></tr>
+          <tr><td data-l="Pieza">Mails</td><td data-l="Servicio">API de Gmail</td></tr>
+          <tr><td data-l="Pieza">Errores</td><td data-l="Servicio">Sentry</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="probalo" aria-labelledby="h-prueba">
+  <div class="wrap">
+    <h2 id="h-prueba">Probalo</h2>
+    <p style="margin-top:12px;opacity:.85">Entrá con la cuenta de demostración, sin registrarte.</p>
+    <div class="rows">
+      <div><small>Demo</small><a class="addr" href="https://autonota-two.vercel.app">autonota-two.vercel.app</a></div>
+      <div><small>Código</small><a class="addr" href="https://github.com/LJGodoy/autonota">github.com/LJGodoy/autonota</a></div>
+      <div><small>API documentada</small><a class="addr" href="https://autonota-api.onrender.com/api/docs">autonota-api.onrender.com/api/docs</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><a href="../../index.html#proyectos">← Volver a todos los proyectos</a> · Lautaro Joaquín Godoy</div></footer>
+</body>
+</html>
