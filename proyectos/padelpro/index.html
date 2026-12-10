@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PadelPro · Lautaro Godoy</title>
+<meta name="description" content="Caso de estudio de PadelPro: el problema, el proceso de análisis, la documentación completa y el sistema publicado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=Saira:wdth,wght@50..125,800&family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="tab" href="../../index.html">Lautaro Godoy</a>
+    <nav aria-label="Secciones">
+      <a href="../../index.html#proyectos" aria-current="page">Proyectos</a>
+      <a href="../../index.html#experiencia">Experiencia</a>
+      <a href="../../index.html#habilidades">Habilidades</a>
+      <a href="../../index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap">
+    <p class="crumb"><a href="../../index.html#proyectos">← Todos los proyectos</a></p>
+    <div class="p-lead">
+      <div>
+        <p class="kicker">Proyecto personal · Diciembre de 2026</p>
+        <h1>PadelPro: los torneos del circuito, sin planillas ni cuentas a mano</h1>
+        <div class="summary">
+          <div><span>Qué es</span><span>Inscripciones, fixture, resultados y ranking de circuitos de pádel.</span></div>
+          <div><span>Para quién</span><span>Dueños de circuitos, jugadores y público.</span></div>
+          <div><span>Mi rol</span><span>Análisis, especificación, pruebas y publicación.</span></div>
+          <div><span>Duración</span><span>Del relevamiento (2/12) a la versión publicada (9/12).</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn main" href="https://padelpro-lac.vercel.app">Ver el sistema</a>
+          <a class="btn" href="#documentacion">Ver la documentación</a>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <div class="pp" role="img" aria-label="Página pública de un torneo de PadelPro: una zona y un partido con la pareja ganadora resaltada">
+          <div class="head"><small>Torneo · 6ta masculino</small><strong>Copa Ribera</strong></div>
+          <div class="body">
+            <div class="zona"><span>Zona A · 4 parejas</span><b>Partidos de la zona ▾</b></div>
+            <div class="mk">
+              <div class="top"><span>Semifinal</span><span>Sáb 19:30 · Cancha 2</span></div>
+              <div class="row win"><span><i></i>Gómez / Ruiz</span><b>6</b><b>4</b><b>6</b></div>
+              <div class="row"><span>Pérez / Díaz</span><b>3</b><b>6</b><b>2</b></div>
+            </div>
+            <div class="mk">
+              <div class="top"><span>Final</span><span>Dom 18:00 · Cancha 1</span></div>
+              <div class="row"><span>1ro de zona A</span><b>–</b><b>–</b><b>–</b></div>
+              <div class="row"><span>1ro de zona B</span><b>–</b><b>–</b><b>–</b></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="note">Recreación de la identidad visual de PadelPro con datos de ejemplo.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="En esta página">
+  <a href="#problema">El problema</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#pruebas">Qué cambió con las pruebas</a>
+  <a href="#alcance">Alcance</a>
+  <a href="#documentacion">Documentación</a>
+  <a href="#tecnologia">Tecnología</a>
+  <a href="#probalo">Probalo</a>
+</nav>
+
+<section class="band" id="problema" aria-labelledby="h-prob">
+  <div class="wrap cols">
+    <div>
+      <h2 id="h-prob">El problema</h2>
+      <p style="margin-top:16px;font-size:18px">El dueño de un circuito junta inscripciones por chat, controla a mano las reglas de categoría, arma zonas y horarios y lleva el ranking anual en una planilla.</p>
+      <p class="soft">PadelPro reúne todo en un solo lugar y aplica solo las reglas de categoría y de competencia.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Tres tipos de usuario</h3>
+      <table class="stack">
+        <thead><tr><th>Usuario</th><th>Qué hace</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Usuario"><b>Dueño del circuito</b></td><td data-l="Qué hace">Crea torneos, confirma parejas, arma el fixture y carga resultados</td></tr>
+          <tr><td data-l="Usuario"><b>Jugador</b></td><td data-l="Qué hace">Se inscribe en pareja desde un link público, sin cuenta</td></tr>
+          <tr><td data-l="Usuario"><b>Visitante</b></td><td data-l="Qué hace">Consulta zonas, llave y ranking desde el celular</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band panel route" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 id="h-proc">Cómo lo encaré</h2>
+    <p class="sub">Del relevamiento con el reglamento de la APA a un sistema publicado.</p>
+    <ol class="stations" style="--n:6">
+      <li><b>Relevamiento</b><span>Reglas de categoría y de competencia, a partir del reglamento.</span><em>2 de diciembre</em></li>
+      <li><b>Requerimientos</b><span>Requisitos con criterios de aceptación y reglas de negocio.</span><em>PRD</em></li>
+      <li><b>Diseño</b><span>Arquitectura, modelo de datos, API, casos de uso y estándares.</span><em>Documentos 02 a 07</em></li>
+      <li><b>Desarrollo</b><span>Construido por partes a partir de la especificación, con asistencia de IA.</span><em>13 partes</em></li>
+      <li><b>Pruebas con usuario</b><span>Lo observado en las páginas públicas volvió a los documentos.</span><em>Ajustes del 9/12</em></li>
+      <li><b>Publicado</b><span>En línea, con respaldo de la base probado.</span><em>9 de diciembre</em></li>
+    </ol>
+    <div class="ai">
+      <p><b>Desarrollo asistido por IA.</b> Mi fuerte es lo que pasa antes del código. El código lo generé con IA a partir de esta especificación y lo validé con pruebas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pruebas" aria-labelledby="h-test">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-test">Qué cambió con las pruebas de usuario</h2>
+      <p>Cada fricción encontrada en las páginas públicas se convirtió en un cambio documentado.</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>Cada zona cargaba todos sus partidos y la página se hacía larga.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>Cada zona muestra su tabla y deja los partidos en un desplegable.</div>
+      <p class="ref">Diseño visual, sección 4</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>El ganador de cada partido no se distinguía.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>La pareja ganadora va en negrita, con la pelota y su fila resaltada.</div>
+      <p class="ref">Diseño visual, sección 4</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>La llave mostraba "1ro de zona (puesto 1)" hasta el final de todas las zonas.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>Los clasificados aparecen en la llave apenas termina su zona.</div>
+      <p class="ref">PRD, sección 9</p>
+    </div>
+    <div class="change">
+      <div class="was"><small>Antes</small>Un error en la inscripción vaciaba el formulario.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="now"><small>Después</small>Se conserva lo cargado y se marca el campo con el error.</div>
+      <p class="ref">EC-38 · Estándares</p>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="alcance" aria-labelledby="h-alc">
+  <div class="wrap">
+    <h2 id="h-alc">Alcance</h2>
+    <div class="grid4" style="margin-top:4px">
+      <div class="item"><h3>Primera versión</h3><p>Todos los requisitos en una sola versión, pensada primero para el celular.</p></div>
+      <div class="item"><h3>Reglas automáticas</h3><p>Categoría pura o suma, hándicap, zonas de la A a la P y ranking anual.</p></div>
+      <div class="item"><h3>Fuera de alcance</h3><p>Montos de pago, partido por el tercer puesto y avisos a jugadores.</p></div>
+      <div class="item"><h3>Costo cero</h3><p>Publicado en planes gratuitos de Vercel y Neon.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="documentacion" aria-labelledby="h-doc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-doc">Documentación</h2>
+      <p>Siete documentos aprobados, que se referencian entre sí.</p>
+    </div>
+    <div class="shelf">
+      <a class="doc" style="--c:var(--red)" href="https://docs.google.com/document/d/1AiqXs2NKLaQWnzX-e_eN1FFb3tdrjxkEfFGn6U9UrtQ/view">
+        <span class="num">01</span><b>PRD: visión y requerimientos</b><span>Problema, usuarios, alcance y requerimientos.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/15ukwfPoCanjP2yMG1-lOhP1yQyy1i1oWtaS1E59iSIg/view">
+        <span class="num">02</span><b>Arquitectura (ADR)</b><span>Decisiones técnicas con sus alternativas.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1xcglbOHuXW-L-sH91DxSV4wKx29v9r7z4chsxnF2mH0/view">
+        <span class="num">03</span><b>Modelo de datos</b><span>Entidades, relaciones y script SQL.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1PLXoLC_mLsZnjS9lyO7KPAziv4UTmpruJH-e78BgJxE/view">
+        <span class="num">04</span><b>API</b><span>Las 48 operaciones del servidor.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1DW5H_k4gM6s7iMJ1WG8sOEvpNGBB290KYEVgul2I1tQ/view">
+        <span class="num">05</span><b>Casos de uso y diagramas de secuencia</b><span>Flujos críticos y diagramas de secuencia.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1n7CE4RNYkz55ILdU5dH8rT9744wq8lQ8Q87EfI5fWUM/view">
+        <span class="num">06</span><b>Estándares y Definition of Done</b><span>Reglas de código y cuándo algo está terminado.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+      <a class="doc" href="https://docs.google.com/document/d/1kUKm3tR4_2Fln4SW1zcLJlAnp-YVnTuKTSFE8ue4T1k/view">
+        <span class="num">07</span><b>Diseño visual</b><span>Colores, letras y estados de la interfaz.</span><span class="ver"><i>Abrir →</i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tecnologia" aria-labelledby="h-tec">
+  <div class="wrap cols">
+    <div>
+      <h2 id="h-tec">Tecnología</h2>
+      <p class="soft" style="margin-top:12px">Elegida y justificada en el documento 02.</p>
+      <div class="tags" style="margin-top:16px">
+        <span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Zod</span><span>OpenAPI</span><span>Jest · Vitest</span><span>Playwright</span><span>Sentry</span>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Dónde corre</h3>
+      <table class="stack">
+        <thead><tr><th>Pieza</th><th>Servicio</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Pieza">Aplicación web</td><td data-l="Servicio">Vercel</td></tr>
+          <tr><td data-l="Pieza">API REST</td><td data-l="Servicio">Vercel, como función, en San Pablo</td></tr>
+          <tr><td data-l="Pieza">Base de datos</td><td data-l="Servicio">Neon, PostgreSQL</td></tr>
+          <tr><td data-l="Pieza">Errores</td><td data-l="Servicio">Sentry</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="probalo" aria-labelledby="h-prueba">
+  <div class="wrap">
+    <h2 id="h-prueba">Probalo</h2>
+    <p style="margin-top:12px;opacity:.85">Las páginas de torneos y rankings son públicas. Para el panel del dueño podés crear una cuenta gratis.</p>
+    <div class="rows">
+      <div><small>Sistema</small><a class="addr" href="https://padelpro-lac.vercel.app">padelpro-lac.vercel.app</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><a href="../../index.html#proyectos">← Volver a todos los proyectos</a> · Lautaro Joaquín Godoy</div></footer>
+</body>
+</html>
