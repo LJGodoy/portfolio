@@ -4,7 +4,7 @@ Contexto de producto durable para cualquier trabajo de diseño sobre este sitio.
 
 ## Qué es
 
-Sitio estático (HTML y CSS, sin build) publicado en Vercel. Presenta a Lautaro Joaquín Godoy, Analista Funcional y Business Analyst en Paraná, Entre Ríos, con más de 4 años en la Municipalidad de Paraná. Tiene una página de inicio y un caso de estudio por proyecto (hoy AutoNota y PadelPro).
+Sitio estático (HTML y CSS, sin build) publicado en Vercel. Presenta a Lautaro Joaquín Godoy, Analista Funcional y Business Analyst en Argentina, con más de 4 años en la Municipalidad de Paraná. Tiene una página de inicio y un caso de estudio por proyecto (hoy AutoNota y PadelPro).
 
 Idioma: español rioplatense (voseo: "probalo", "hablemos"). El CV existe también en inglés, el sitio no.
 
