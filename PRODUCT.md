@@ -34,7 +34,7 @@ Consecuencias:
 
 ## Lo que NO debe parecer
 
-- **Un CV de Word pasado a la web.** Nada de listas de viñetas sin evidencia. Cada afirmación se apoya en algo verificable: un caso, un documento, una demo publicada, un cambio que salió de una prueba con usuarios.
+- **Un CV de Word pasado a la web.** Nada de listas de viñetas sin evidencia. Cada afirmación se apoya en algo verificable: un caso, un documento, una demo publicada, un cambio que salió de una prueba.
 
 ## Contenido y verdad del producto
 
